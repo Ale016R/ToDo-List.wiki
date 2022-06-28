@@ -1,4 +1,4 @@
-Welcome to the ToDo-List wiki!
+
 
 *ToDo List for the Ruby on Rails Bootcamp project.*
 
