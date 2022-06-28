@@ -1,6 +1,6 @@
 Welcome to the ToDo-List wiki!
 
-ToDo List for the Ruby on Rails Bootcamp project.
+*ToDo List for the Ruby on Rails Bootcamp project.*
 
 When you start the application, the first thing you will see is the page to log in or create an account.
 
