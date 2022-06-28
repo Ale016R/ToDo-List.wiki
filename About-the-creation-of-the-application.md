@@ -8,3 +8,11 @@ To validate that in the application, when creating a user, an email and a passwo
 ## Devise Gem
 
 To build the users in the application, I made use of the devise gem. This gem automatically generated the views and documents needed for its implementation. 
+
+## One user can have many items
+
+In the User model, I specified that a user can have many items. 
+
+In the item model, I specified that the items belong to one user.
+
+This allows the application to not display the tasks of a user other than the one logged in. 
