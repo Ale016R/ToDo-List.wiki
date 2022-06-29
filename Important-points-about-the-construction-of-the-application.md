@@ -7,6 +7,10 @@ app/models/user.rb
   validates :password, presence: true
 ```
 
+app/models/item.rb
+```ruby
+  validates :title, presence: true
+```
 
 ## Devise Gem
 
