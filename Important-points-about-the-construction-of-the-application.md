@@ -18,6 +18,7 @@ To build the users in the application, I made use of the devise gem. This gem au
 
 ```ruby
 rails generate devise:views
+rails generate devise:install
 ```
 
 ## One user can have many items
