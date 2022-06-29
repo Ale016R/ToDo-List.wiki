@@ -16,6 +16,10 @@ app/models/item.rb
 
 To build the users in the application, I made use of the devise gem. This gem automatically generated the views and documents needed for its implementation. 
 
+```ruby
+rails generate devise:views
+```
+
 ## One user can have many items
 
 In the User model, I specified that a user can have many items. 
