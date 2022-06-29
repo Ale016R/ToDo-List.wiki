@@ -20,6 +20,16 @@ To build the users in the application, I made use of the devise gem. This gem au
 
 In the User model, I specified that a user can have many items. 
 
+app/models/user.rb
+```ruby
+   has_many :items 
+```
+
 In the item model, I specified that the items belong to one user.
+
+app/models/item.rb
+```ruby
+  belongs_to :user
+```
 
 This allows the application to not display the tasks of a user other than the one logged in. 
